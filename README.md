@@ -127,3 +127,4 @@ setPulseColor(sentimentScore)          // 0-1
 | framer-motion | ^11.2.10 | Smooth animations (future use) |
 | recharts | ^2.12.7 | Charts (future portfolio charts) |
 | lucide-react | ^0.383.0 | Icons (future use) |
+# Force rebuild
