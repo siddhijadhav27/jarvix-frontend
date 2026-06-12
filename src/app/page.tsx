@@ -47,7 +47,7 @@ export default function Home() {
             btcPrice={fmt(prices?.BTC ?? 73085)}
             ethPrice={fmt(prices?.ETH ?? 1997.95)}
             solPrice={fmt(prices?.SOL ?? 152.40)}
-            portfolio={fmt(portfolio?.total_value ?? 313342)}
+            portfolio={fmt(portfolio?.total_value ?? 100000)}
           />
           <div className="center-line-bottom" />
         </div>
